@@ -1,0 +1,49 @@
+====================================================
+  ani-cli Windows VLC Setup - Quick Guide
+====================================================
+
+REQUIREMENTS (install these first):
+-------------------------------------
+1. Git for Windows  → https://git-scm.com/download/win
+2. VLC Media Player → https://www.videolan.org/vlc/
+
+HOW TO WATCH ANIME:
+-------------------------------------
+1. Open play_anime.bat in Notepad
+2. Edit these 4 lines at the top:
+     set ANIME=one piece       ← anime name
+     set EPISODE=405           ← episode number
+     set QUALITY=best          ← best/1080/720/480/360
+     set SUB_OR_DUB=sub        ← sub or dub
+3. Save the file
+4. Double-click play_anime.bat
+
+HOW TO UPDATE ani-cli:
+-------------------------------------
+- Double-click update.bat anytime
+- Or play_anime.bat auto-updates every launch
+
+FILES IN THIS FOLDER:
+-------------------------------------
+  ani-cli         → the main script (do not edit)
+  play_anime.bat  → double-click to watch anime
+  update.bat      → double-click to update ani-cli
+
+QUALITY OPTIONS:
+-------------------------------------
+  best  → highest available (default)
+  1080  → 1080p
+  720   → 720p
+  480   → 480p
+  360   → 360p
+  worst → lowest quality
+
+TIPS:
+-------------------------------------
+- For dubbed anime: set SUB_OR_DUB=dub
+- Anime names are fuzzy matched, so
+  "one piece" or "onepiece" both work
+- Episode range: change EPISODE to e.g. 1-10
+  to watch episodes 1 through 10
+
+====================================================
